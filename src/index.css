@@ -16,3 +16,34 @@ body {
   gap: 16px;
   flex-wrap: wrap;
 }
+
+.shop__summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.total {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.reset {
+  padding: 6px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.reset:hover:not(:disabled) {
+  background: #f0f0f0;
+}
+
+.reset:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
